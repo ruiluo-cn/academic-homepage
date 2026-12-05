@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Teaching — Your Name</title>
+  <meta name="description" content="Courses taught by Your Name." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="wrap nav">
+      <a class="brand" href="index.html">Your Name <span>/ 你的名字</span></a>
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="publications.html">Publications</a></li>
+        <li><a href="teaching.html" class="active">Teaching</a></li>
+        <li><a href="team.html">Team</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <section class="wrap page-head">
+      <h1>Teaching</h1>
+      <p>
+        I believe circuits are best learned by building them. My courses pair rigorous
+        analysis with hands-on design projects, from a single transistor to a complete
+        measurement system.
+      </p>
+    </section>
+
+    <section class="wrap section" style="padding-top: 8px;">
+      <div class="section-head">
+        <h2>Courses <span class="cn">课程</span></h2>
+      </div>
+
+      <div class="course">
+        <div class="course-term">Spring 2027</div>
+        <div>
+          <h3>Analog Integrated Circuit Design</h3>
+          <p>Graduate level · 3 credits · Instructor. Device models, biasing, noise, frequency response, and the design of operational amplifiers and data converters.</p>
+        </div>
+      </div>
+
+      <div class="course">
+        <div class="course-term">Fall 2026</div>
+        <div>
+          <h3>Microelectronic Circuits</h3>
+          <p>Undergraduate level · 4 credits · Instructor. From semiconductor physics to single-stage and multi-stage amplifiers, with a weekly laboratory component.</p>
+        </div>
+      </div>
+
+      <div class="course">
+        <div class="course-term">Spring 2026</div>
+        <div>
+          <h3>Mixed-Signal System Design</h3>
+          <p>Graduate level · 3 credits · Co-instructor. Interfaces between analog front-ends and digital back-ends, clocking, and layout-aware design practice.</p>
+        </div>
+      </div>
+
+      <div class="course">
+        <div class="course-term">Fall 2025</div>
+        <div>
+          <h3>Teaching Assistant — Introduction to VLSI</h3>
+          <p>Undergraduate level · Led tutorials and laboratory sessions; designed the final project and grading rubric.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap section">
+      <div class="section-head">
+        <h2>Teaching Philosophy <span class="cn">教学理念</span></h2>
+      </div>
+      <div class="prose">
+        <p>
+          Circuit design is a craft. Students learn it the way apprentices learn a trade:
+          by touching real silicon, measuring real noise, and debugging real failures.
+          My lectures therefore end where the lab begins — every concept is tied to a
+          measurement students can make themselves.
+        </p>
+        <p>
+          I also care a great deal about clarity in writing. Reports, datasheets, and
+          design reviews are part of the engineering, not an afterthought, and I grade
+          them as such.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <span>© 2026 Your Name. All rights reserved.</span>
+      <span>Built with plain HTML &amp; CSS · Hosted on GitHub Pages</span>
+    </div>
+  </footer>
+
+  <script>
+    const toggle = document.querySelector('.nav-toggle');
+    const links = document.querySelector('.nav-links');
+    toggle.addEventListener('click', () => {
+      const open = links.classList.toggle('open');
+      toggle.setAttribute('aria-expanded', String(open));
+    });
+  </script>
+</body>
+</html>
